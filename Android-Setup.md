@@ -9,5 +9,5 @@ Now lets' look at how to get this running under android.
 
 This will make sure that your module is ready in the android build. Now you can export the games / scenes that use godot_sam in them.
 
-* Caution
+# Caution
 Due to a bug in the build system, you will see .dynlib being generated under bin directory when you compile godot for android. Just rename the .dynlib to .so and follow the above procedure and you should be fine.
