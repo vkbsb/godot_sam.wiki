@@ -2,6 +2,7 @@ Welcome to the godot_sam wiki!
 
 **How to Start**
 * Download the zip of the repo or clone it into the modules directory of GoDot Engine source directory. 
+* Name the module directory as superanim 
 * Compile the code. Once you compile it successfully.
 * you will see a "SuperAnimNode" under Nodes, add it to the scene.
 * download the sample sam files and Converter from https://github.com/raymondlu/super-animation-samples
