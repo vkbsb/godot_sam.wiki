@@ -10,8 +10,8 @@ Welcome to the godot_sam wiki!
 `
 
 
-    #load the fish animation.
-    load_anim("res://fish/fish.sam"); 
+    #load the attack_front animation.
+    load_anim("res://attack_front/attack_front.sam"); 
     
     #print the stage width/height
     print("Width: " + str(get_width()) + " Height: " + str(get_height())) 
@@ -19,8 +19,12 @@ Welcome to the godot_sam wiki!
     #check if a particular animation is preset
     print("HasSection: " + str(pAnimNode.has_section("active")))
 
+    #to change weapon / gun use replace_sprite function 
+    #replace_sprite("res://originalspritepath", "res://newspritepath") example 
+    replace_sprite("res://attack_front/attack_front_60x135.png", "res://attack_front/sword_new.png")
+
     #play the animation in a loop.
-    play_section("active", true) 
+    play_section("attack", true) 
 ` 
 
 
