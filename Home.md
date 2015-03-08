@@ -22,3 +22,6 @@ Welcome to the godot_sam wiki!
     #play the animation in a loop.
     play_section("active", true) 
 ` 
+
+
+You can set the sam file to load for a node by selecting  the node and setting the SuperAnim property under inspector tab.  You can then just put int he label name for animation to see it play in the editor.
